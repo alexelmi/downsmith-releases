@@ -32,20 +32,20 @@
 
 ## Why Downsmith
 
-- **Built for AI agents.** Coding agents write plans, specs and notes as Markdown. Downsmith follows the file as the agent rewrites it and marks what changed, in the source and in the preview, with *Next change* and *Seen*. It can also follow the newest Markdown file of a folder. Downsmith itself has no AI and sends nothing anywhere.
+- **Built for AI agents.** Coding agents write plans, specs and notes as Markdown. Downsmith follows the file as the agent rewrites it and marks what changed, in the source and in the preview, with *Next change* and *Seen*. It can also follow the newest Markdown file of a folder. Downsmith itself has no AI and sends your files nowhere.
 - **Diagrams and math.** Mermaid code blocks are drawn as diagrams (flowcharts, sequence, class, state, Gantt …) and formulas in `$…$` or `$$…$$` are typeset, in light and dark, offline. The HTML export keeps them.
 - **Images.** Local images (also SVG) show in the preview. Paste a screenshot or drop an image into the editor and it is copied into an `assets` folder next to the document. Images from the web are not loaded.
-- **Live preview.** Source on the left, rendered page on the right, scrolling together. Tables, task lists you can tick off, footnotes, note boxes and code blocks with syntax highlighting.
+- **Live preview.** Source on the left, rendered page on the right, scrolling together. Tables, task lists you can tick off, footnotes, note boxes and code blocks with syntax highlighting. Code blocks, diagrams and formulas have a Copy button, and the preview is drawn in the background, so typing stays smooth even in files with tens of thousands of lines.
 - **Write.** Bold, italic, links and headings from the Format menu. Focus mode fades everything but the current paragraph, typewriter scrolling keeps your line in the middle, and a status bar counts words and reading time.
 - **Find and jump.** Search and replace, search every Markdown file of a folder (`⇧⌘F`) with a click to the hit, a command palette (`⇧⌘P`) for any command or file, and an outline of your headings in the sidebar.
-- **Always up to date.** When another program changes an open file, Downsmith shows the new text (and asks first if you have unsaved edits). Drop files or a folder on the window to open them.
+- **Always up to date.** When another program changes an open file, Downsmith shows the new text (and asks first if you have unsaved edits). Drop files or a folder on the window to open them. The direct download also has *Help > Check for Updates…*, one request to GitHub, only when you click.
 - **Tabs.** Open several files at once, each with its own undo history. Your tabs come back at the next start, and closing with unsaved changes asks Save, Don't Save or Cancel.
 - **Your view.** Show only the source, only the preview or both side by side. Hide the sidebar and drag the dividers to resize the columns. Downsmith remembers your layout.
 - **Folders and recent files.** Open a folder, browse its Markdown files in a sidebar and jump back to what you edited last.
 - **Native.** The real menu bar with the shortcuts you know, in English or German. It uses the system web view instead of shipping a browser, so the macOS download is about 13 MB, diagrams and math included.
 - **Light and dark.** Editor, preview and export follow your system appearance.
 - **Export.** Save a self-contained HTML page, or print to PDF through the system dialog.
-- **Private.** It works offline and sends nothing anywhere. Your documents stay on your computer.
+- **Private.** It works offline and sends your files nowhere. Your documents stay on your computer. The only request the app can make is the update check of the direct download, and only on your click.
 
 ## A look around
 
@@ -95,7 +95,7 @@ Grab the file for your system from the **[latest release](../../releases/latest)
 1. Download the `.dmg`, open it and drag **Downsmith** onto *Applications*.
 2. Start it. The app is signed and notarized by Apple, so there is no Gatekeeper warning.
 
-Downsmith is also in the [Mac App Store](https://apps.apple.com/app/id6818861246).
+Downsmith is also in the [Mac App Store](https://apps.apple.com/app/id6818861246), which updates it for you. The direct download updates through *Help > Check for Updates…* (it points you to the download page for the new file).
 
 ### Linux (64-bit)
 | Package | Install |
