@@ -33,16 +33,18 @@
 ## Why Downsmith
 
 - **Built for AI agents.** Coding agents write plans, specs and notes as Markdown. Downsmith follows the file as the agent rewrites it and marks what changed, in the source and in the preview, with *Next change* and *Seen*. It can also follow the newest Markdown file of a folder. Downsmith itself has no AI and sends your files nowhere.
+- **Floating window.** `⇧⌘T` shows a saved file in a small read-only window that stays above the others, for example the agent's plan beside your terminal. It follows the file, marks what changed, can be unpinned and comes back at the next start.
+- **Compare with the last commit.** *View > Compare with Last Commit* marks in the source and the preview what differs from the last Git commit. In the sidebar, files that are changed or new get a dot. Downsmith reads the repository itself: no Git program needed, nothing is written to it, nothing goes online.
 - **Diagrams and math.** Mermaid code blocks are drawn as diagrams (flowcharts, sequence, class, state, Gantt …) and formulas in `$…$` or `$$…$$` are typeset, in light and dark, offline. The HTML export keeps them.
 - **Images.** Local images (also SVG) show in the preview. Paste a screenshot or drop an image into the editor and it is copied into an `assets` folder next to the document. Images from the web are not loaded.
-- **Live preview.** Source on the left, rendered page on the right, scrolling together. Tables, task lists you can tick off, footnotes, note boxes and code blocks with syntax highlighting. Code blocks, diagrams and formulas have a Copy button, and the preview is drawn in the background, so typing stays smooth even in files with tens of thousands of lines.
+- **Live preview.** Source on the left, rendered page on the right, scrolling together. Tables, task lists you can tick off, footnotes, note boxes and code blocks with syntax highlighting. Completed tasks are dimmed and struck through (*View > Dim Completed Tasks*). Code blocks, diagrams and formulas have a Copy button, and in large files the preview waits for a short pause in typing, so typing stays smooth.
 - **Write.** Bold, italic, links and headings from the Format menu. Focus mode fades everything but the current paragraph, typewriter scrolling keeps your line in the middle, and a status bar counts words and reading time.
 - **Find and jump.** Search and replace, search every Markdown file of a folder (`⇧⌘F`) with a click to the hit, a command palette (`⇧⌘P`) for any command or file, and an outline of your headings in the sidebar.
 - **Always up to date.** When another program changes an open file, Downsmith shows the new text (and asks first if you have unsaved edits). Drop files or a folder on the window to open them. The direct download also has *Help > Check for Updates…*, one request to GitHub, only when you click.
 - **Tabs.** Open several files at once, each with its own undo history. Your tabs come back at the next start, and closing with unsaved changes asks Save, Don't Save or Cancel.
 - **Your view.** Show only the source, only the preview or both side by side. Hide the sidebar and drag the dividers to resize the columns. Downsmith remembers your layout.
-- **Folders and recent files.** Open a folder, browse its Markdown files in a sidebar and jump back to what you edited last.
-- **Native.** The real menu bar with the shortcuts you know, in English or German. It uses the system web view instead of shipping a browser, so the macOS download is about 13 MB, diagrams and math included.
+- **Folders and recent files.** Open a folder, browse its Markdown files in a sidebar and jump back to what you edited last. A right-click on a tab, file or folder shows it in Finder (on Linux in the file manager) or copies its path.
+- **Native.** The real menu bar with the shortcuts you know, in English or German. It uses the system web view instead of shipping a browser, so the macOS download is about 14 MB, diagrams and math included.
 - **Light and dark.** Editor, preview and export follow your system appearance.
 - **Export.** Save a self-contained HTML page, or print to PDF through the system dialog.
 - **Private.** It works offline and sends your files nowhere. Your documents stay on your computer. The only request the app can make is the update check of the direct download, and only on your click.
@@ -51,19 +53,19 @@
 
 <table>
   <tr>
-    <td width="50%"><img src="img/02-agent-changes.png" alt="After an AI agent changed the plan: the changed lines are marked in the source and the preview"></td>
-    <td width="50%"><img src="img/03-tables-and-tasks.png" alt="Tables and task lists in the preview"></td>
+    <td width="50%"><img src="img/02-floating-window.png" alt="An AI agent's plan in a small floating window beside the terminal"></td>
+    <td width="50%"><img src="img/03-agent-changes.png" alt="After an AI agent changed the plan: the changed lines are marked in the source and the preview"></td>
   </tr>
   <tr>
-    <td width="50%"><img src="img/04-code.png" alt="Code blocks with syntax highlighting"></td>
-    <td width="50%"><img src="img/05-dark-mode.png" alt="Dark mode"></td>
+    <td width="50%"><img src="img/04-tables-and-tasks.png" alt="Tables and task lists in the preview"></td>
+    <td width="50%"><img src="img/05-code.png" alt="Code blocks with syntax highlighting"></td>
   </tr>
   <tr>
-    <td width="50%"><img src="img/06-folders.png" alt="A folder of notes in the sidebar"></td>
-    <td width="50%"><img src="img/07-command-palette.png" alt="The command palette with open notes and menu commands with their shortcuts"></td>
+    <td width="50%"><img src="img/06-dark-mode.png" alt="Dark mode"></td>
+    <td width="50%"><img src="img/07-folders.png" alt="A folder of notes in the sidebar"></td>
   </tr>
   <tr>
-    <td width="50%"><img src="img/08-outline.png" alt="The outline of a note in the sidebar"></td>
+    <td width="50%"><img src="img/08-command-palette.png" alt="The command palette with open notes and menu commands with their shortcuts"></td>
     <td width="50%"><img src="img/01-write-and-preview.png" alt="Several notes in tabs, source on the left and preview on the right"></td>
   </tr>
   <tr>
@@ -120,6 +122,9 @@ The packages need WebKitGTK 4.1 (`libwebkit2gtk-4.1`). The Linux builds are new 
 | Print / Save as PDF | `⌘P` | `Ctrl+P` |
 | Show or hide the sidebar | `⇧⌘B` | `Ctrl+Shift+B` |
 | Source only / both / preview only | `⌥⌘1` / `⌥⌘2` / `⌥⌘3` | `Ctrl+Alt+1` / `2` / `3` |
+| Open in floating window | `⇧⌘T` | `Ctrl+Shift+T` |
+| Show in Finder / file manager | `⌥⌘R` | `Ctrl+Alt+R` |
+| Copy file path | `⌥⌘C` | `Ctrl+Alt+C` |
 | Larger / smaller / actual text size | `⌘+` / `⌘-` / `⌘0` | `Ctrl+` / `Ctrl-` / `Ctrl+0` |
 | Find / next / previous | `⌘F` / `⌘G` / `⇧⌘G` | `Ctrl+F` / `Ctrl+G` / `Ctrl+Shift+G` |
 | Find and replace | `⌥⌘F` | `Ctrl+Alt+F` |
